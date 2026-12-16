@@ -6,14 +6,14 @@ Los importes que salen abajo son precios públicos del 16/12/2026. Cambian. El I
 
 - Libelium One no publica precio en euros. No hay cifra.
 - El nodo de Libelium en liquidación se vende sin sondas. No está dicho qué sondas harían falta ni a qué precio. Libelium, además, está descartado.
-- En el prototipo (23,30 €, 3,29 €, 2,95 €, 1,99 € y 1,95 €) no está separado si el importe lleva IVA. En SenseCAP S2120 («desde unos 276 €») y en la pasarela RAK7268V2 (129 €) tampoco. En Dragino sí dice «sin IVA» (92,60 € y 40 €). En la liquidación de Libelium sí dice «con IVA» (unos 682 €).
-- Caja, mástil y placa solar quedan fuera de los unos 35 €. No hay precio de ninguno.
+- En el prototipo del mediodía (23,30 €, 3,29 €, 2,95 €, 1,99 € y 1,95 €) no estaba separado si el importe llevaba IVA. Por la tarde, en [hardware](hardware.md), las fichas ya lo dicen donde la tienda lo separa, y algunos importes han cambiado. El registro está en [decisiones](decisiones.md). En la liquidación de Libelium sí decía «con IVA» (unos 682 €) desde el mediodía.
+- Caja, prensaestopas, membrana, mástil y pica de tierra siguen sin precio verificado. El panel, la celda y el cargador del nodo ya tienen precio en [hardware](hardware.md). La Heltec, para Mallorca, sigue pendiente: Mauser publica 23,30 € con IVA al 23 % y envío a península.
 - Qué transformador pide la electroválvula de 24 V, y cuánto cuesta. El relé de 5 V no lo sustituye; el modelo no está escrito.
 - Qué cuenta como parcela cercana para compartir la pasarela: distancia, desnivel, obstáculos.
 - Si el SenseCAP S2120 es uno por instalación o uno por parcela.
 - Dónde se guardan las medidas y dónde se miran.
 - Cada cuánto mide el nodo y cuánto tiempo duerme.
-- Cómo se alimenta el nodo en la parcela. La placa solar no entra en los unos 35 € y no hay otra fuente escrita.
+- Cómo se alimenta el nodo en la parcela, como decisión. En [hardware](hardware.md) hay una hipótesis solar (cada 15 minutos, celda de ion-litio, panel de 3 W) con precios. No está cerrada. La LiFePO4 y el kit solar de una pasarela sin corriente siguen sin precio.
 - Quién pone el internet de la pasarela.
 - Si el olivo y el pistacho piden las mismas medidas y el mismo hardware que la viña.
 - Cuánta precisión pierde el sensor capacitivo barato en viña. Se sabe que pierde; no hay número.

@@ -18,8 +18,8 @@ Lo que ya está elegido (Libelium fuera, prototipo para aprender, opción profes
 
 - **Radio en el campo.** LoRaWAN EU868 ya está anotado en decisiones. Por escribir como requisito: alcance, consumo y ciclo de trabajo.
 - **WiFi.** El del ESP32 llega dentro de la bodega y no entre las viñas. Por escribir: si hace falta para algo más.
-- **Alimentación.** Por escribir: cómo se alimenta el nodo en la parcela y cómo se alimenta la válvula.
-- **Caja, mástil y placa solar.** El prototipo (unos 35 € de electrónica, precio público del 16/12/2026; cambia, y el IVA varía según la tienda) no los incluye. Por escribir.
+- **Alimentación.** Por escribir: cómo se alimenta el nodo en la parcela y cómo se alimenta la válvula. En [hardware](hardware.md) hay un balance solar del nodo (hipótesis del 16/12/2026, con precios de panel, celda y cargador) y el caso de la pasarela sin corriente, que sigue sin kit. No está cerrado.
+- **Caja, mástil y placa solar.** El prototipo del mediodía (unos 35 € de electrónica, precio público del 16/12/2026; cambia, y el IVA varía según la tienda) no los incluía. En [hardware](hardware.md) el panel, la celda y el cargador ya tienen precio verificado; la caja, el mástil y la toma de tierra siguen pendientes. Por escribir como requisito.
 - **Electroválvula de 24 V.** El relé de 5 V no la abre solo; hace falta su transformador. Por escribir qué hay que dejar instalado.
 - **Precisión del suelo en viña.** El sensor barato pierde precisión. Por escribir el mínimo que sí valdría en una instalación.
 - **Coste.** Prototipo para aprender en una parcela; equipo profesional si el cliente paga la instalación. Por escribir si hay un tope.
